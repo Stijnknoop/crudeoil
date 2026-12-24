@@ -4,9 +4,9 @@
 * **Filters:** Expected Win (`>=0.15%`) | Dwell Block (`10m`) | Cluster Exit (`30m`) | BE Trigger (`|Z|=0.5`)
 
 ### 📈 Session Key Performance Metrics
-* **Total Scaled Batches Executed:** 8
-* **Batch Win Rate:** 25.00%
-* **Net Portfolio Session Yield (10x Leveraged Portfolio):** **-1.2591%**
+* **Total Scaled Batches Executed:** 9
+* **Batch Win Rate:** 33.33%
+* **Net Portfolio Session Yield (10x Leveraged Portfolio):** **-1.0854%**
 
 ### 📜 Session Transaction Ledger
 | Slot | Entry Time | Exit Time | US500 Pos | Entry US500 | Exit US500 | Gold Pos | Entry GOLD | Exit GOLD | PnL Trade Combination | Reason |
@@ -19,3 +19,4 @@
 | **Slot 2** | 15:33 | 16:02 | `LONG` | 7304.30 | 7298.60 | `SHORT` | 3592.27 | 3607.17 | **-0.2464%** | `CRITICAL_DWELL_TIME_EXCEEDED` |
 | **Slot 3** | 15:40 | 16:02 | `LONG` | 7302.90 | 7298.60 | `SHORT` | 3598.11 | 3607.17 | **-0.1553%** | `CRITICAL_DWELL_TIME_EXCEEDED` |
 | **Slot 4** | 15:43 | 16:02 | `LONG` | 7305.30 | 7298.60 | `SHORT` | 3604.82 | 3607.17 | **-0.0785%** | `CRITICAL_DWELL_TIME_EXCEEDED` |
+| **Slot 1** | 19:43 | 20:13 | `SHORT` | 7314.40 | 7308.00 | `LONG` | 3591.44 | 3593.29 | **0.0695%** | `CRITICAL_DWELL_TIME_EXCEEDED` |
